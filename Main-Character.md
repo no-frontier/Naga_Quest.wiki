@@ -1,9 +1,9 @@
-Name: unknown
+**Name:** unknown
 
-Age: unknown
+**Age:** unknown
 
-Specie: naga/lamia
+**Specie:** naga/lamia
 
-Biography: unknown
+**Biography:** unknown
 
-Job: empty
+**Job:** empty
